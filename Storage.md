@@ -2,7 +2,9 @@
 > This plugin's storage API allows you to access all this.
 
 ## Contents of this page:
-* Storage
+* [Storage](https://github.com/SIsilicon/GodotFirebase/wiki/Storage#storage)
+* [StorageReference](https://github.com/SIsilicon/GodotFirebase/wiki/Storage#storagereference)
+* [StorageTask](https://github.com/SIsilicon/GodotFirebase/wiki/Storage#storagetask)
 
 ***
 
